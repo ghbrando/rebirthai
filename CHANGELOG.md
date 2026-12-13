@@ -10,7 +10,22 @@ How this file is maintained:
 
 ## [Unreleased]
 
+### Added
+
 ### Changed
+
+### Fixed
+
+### Security
+
+## [0.2.0] - 2026-12-13
+
+Private-beta readiness: dashboard, account deletion, reports and takedown, installable app,
+resumable video uploads, accessibility and plain-language passes, plus project guardrails.
+
+### Changed
+- Demo GIFs added for the earlier visible changes (#39–#52), so each can be reviewed by watching it (#59, [record](docs/changelog/2026-11-19-pr-59-backfill-demo-gifs.md))
+- Pull requests that change a screen now need a demo GIF to merge, and the agent guard's tests can fail the checks (#57, #58, [record](docs/changelog/2026-11-19-pr-57-demo-gif-check.md), [record](docs/changelog/2026-11-19-pr-58-guard-tests-fail-ci.md))
 - Every agent role the project uses now lives in the repo, the safety guard is tested on every pull request, and the change-record index is complete (#56, [record](docs/changelog/2026-11-17-pr-56-agent-roles.md))
 - Implementation plan and roadmap now show the work merged through November 3, the private beta scope and Phase 8 ([record](docs/changelog/2026-11-04-plan-refresh.md))
 - Accessibility pass: visible focus rings, darker small text and input borders, labelled fields with announced errors, coach messages announced, skip link and page titles (#15, [record](docs/changelog/2026-11-02-pr-50-accessibility.md))
@@ -54,7 +69,6 @@ First working MVP, built in a hackathon sprint. Code-complete for SDD stories US
 SDD's pass/fail checks are not yet verified (see Issues #10–#17).
 
 ### Added
-- Local test environment with made-up people, so demos and reviews never use real accounts; fixes a sign-in loop in demo mode (#34, [record](docs/changelog/2026-11-01-local-test-env.md))
 - Sign in with an email link or Google, and create a profile with a unique handle, photo and bio (#3, [record](docs/changelog/2026-10-24-auth-profile.md))
 - Change your handle without breaking links: old links keep working forever (#3, [record](docs/changelog/2026-10-24-auth-profile.md))
 - AI coach that interviews you one question at a time through life before, the turning point and life after, and picks up where you left off (#4, [record](docs/changelog/2026-10-24-ai-coach.md))
@@ -72,5 +86,6 @@ SDD's pass/fail checks are not yet verified (see Issues #10–#17).
 - Location data is removed from uploaded photos; drafts and their media stay private until you publish (#6, [record](docs/changelog/2026-10-24-editor-media.md))
 - Contact phone and email are shared only if you turn them on (#3, [record](docs/changelog/2026-10-24-auth-profile.md))
 
-[Unreleased]: https://github.com/ghbrando/rebirthai/compare/main...dev
+[Unreleased]: https://github.com/ghbrando/rebirthai/compare/v0.2.0...dev
+[0.2.0]: https://github.com/ghbrando/rebirthai/compare/46edba4...v0.2.0
 [0.1.0]: https://github.com/ghbrando/rebirthai/tree/46edba4
