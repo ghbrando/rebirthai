@@ -42,6 +42,7 @@ How this file is maintained:
 - Branch protection: work flows `feature/*` → `dev` → `staging` → `main`, and only the owner can approve promotions to `staging` and `main` (#1, [record](docs/changelog/2026-10-26-pr-21-lab3-planning.md))
 
 ### Security
+- Vite patched to 8.3.8 (critical remote-code-execution advisory in test tooling) (#67, [record](docs/changelog/2026-12-17-pr-67-security-patches.md))
 - Link-preview image library patched to 1.1.0, plus minimatch and semver fixes; no open advisories remain (#66, [record](docs/changelog/2026-12-16-pr-66-security-patches.md))
 - cross-spawn patched to 7.1.2 (critical command-injection advisory in dev tooling) (#64, [record](docs/changelog/2026-12-01-pr-64-security-patches.md))
 - shadcn CLI patched to 4.23.1 (minimatch advisory in dev tooling) (#63, [record](docs/changelog/2026-11-26-pr-63-security-patches.md))
