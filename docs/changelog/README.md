@@ -15,6 +15,14 @@ Release summaries live in `CHANGELOG.md` and link here.
 
 | Date | PR | Change | Issues |
 |---|---|---|---|
+| 2026-12-17 | #67 | [Vite patch in test tooling](2026-12-17-pr-67-security-patches.md) | — |
+| 2026-12-16 | #66 | [Link-preview library, minimatch and semver patches](2026-12-16-pr-66-security-patches.md) | — |
+| 2026-12-01 | #64 | [cross-spawn patch](2026-12-01-pr-64-security-patches.md) | — |
+| 2026-11-26 | #63 | [shadcn CLI patch](2026-11-26-pr-63-security-patches.md) | — |
+| 2026-11-21 | #60 | [Next.js 16.4.6 and in-range dependency fixes](2026-11-21-pr-60-security-patches.md) | — |
+| 2026-11-19 | #59 | [Demo GIFs for earlier visible changes](2026-11-19-pr-59-demo-gif-backfill.md) | — |
+| 2026-11-19 | #58 | [Guard tests fail CI when a case is wrong](2026-11-19-pr-58-guard-tests-fail-ci.md) | — |
+| 2026-11-19 | #57 | [Visible changes need a demo GIF to merge](2026-11-19-pr-57-demo-gif-check.md) | — |
 | 2026-11-17 | #56 | [Agent roles in the repo, and setup gaps found by a fresh-session check](2026-11-17-pr-56-agent-roles.md) | — |
 | 2026-11-04 | #55 | [Plan and roadmap now match the work merged since October](2026-11-04-plan-refresh.md) | #53, #54 |
 | 2026-11-02 | #52 | [Resumable uploads for large videos](2026-11-02-pr-52-resumable-uploads.md) | #13 |
