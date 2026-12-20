@@ -3,12 +3,12 @@ pr: 66
 issues: []
 date: 2026-12-16
 branch: fix/security-2026-12-16
-merge_commit: pending
+merge_commit: 094c761
 author: lead-chief-of-staff (overnight run)
 ids: []
 areas: [package-lock.json]
 type: security
-status: open
+status: merged
 ---
 
 # Preview-image library, minimatch and semver patches

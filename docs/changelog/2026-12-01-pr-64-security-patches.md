@@ -3,12 +3,12 @@ pr: 64
 issues: []
 date: 2026-12-01
 branch: fix/security-2026-12-01
-merge_commit: pending
+merge_commit: 1f1824a
 author: lead-chief-of-staff (overnight run)
 ids: []
 areas: [package-lock.json]
 type: security
-status: open
+status: merged
 ---
 
 # cross-spawn patch (command injection advisory)

@@ -3,12 +3,12 @@ pr: 63
 issues: []
 date: 2026-11-26
 branch: fix/security-2026-11-26
-merge_commit: pending
+merge_commit: 9af87d1
 author: lead-chief-of-staff (overnight run)
 ids: []
 areas: [package-lock.json]
 type: security
-status: open
+status: merged
 ---
 
 # shadcn CLI patch (minimatch advisory)

@@ -3,12 +3,12 @@ pr: 67
 issues: []
 date: 2026-12-17
 branch: fix/security-2026-12-17
-merge_commit: pending
+merge_commit: c778a64
 author: lead-chief-of-staff (overnight run)
 ids: []
 areas: [package-lock.json]
 type: security
-status: open
+status: merged
 ---
 
 # Vite patch in test tooling

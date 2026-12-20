@@ -11,6 +11,7 @@ How this file is maintained:
 ## [Unreleased]
 
 ### Changed
+- Pull requests with visible changes now need a demo GIF before they can merge, and the safety-guard tests now fail the checks when a case is wrong (#57, #58, records: [GIF check](docs/changelog/2026-11-19-pr-57-demo-gif-check.md), [guard tests](docs/changelog/2026-11-19-pr-58-guard-tests-fail-ci.md))
 - Every agent role the project uses now lives in the repo, the safety guard is tested on every pull request, and the change-record index is complete (#56, [record](docs/changelog/2026-11-17-pr-56-agent-roles.md))
 - Implementation plan and roadmap now show the work merged through November 3, the private beta scope and Phase 8 ([record](docs/changelog/2026-11-04-plan-refresh.md))
 - Accessibility pass: visible focus rings, darker small text and input borders, labelled fields with announced errors, coach messages announced, skip link and page titles (#15, [record](docs/changelog/2026-11-02-pr-50-accessibility.md))
